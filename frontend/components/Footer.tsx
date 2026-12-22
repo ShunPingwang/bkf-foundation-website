@@ -10,7 +10,7 @@ export default function Footer({ s }: { s: SiteSettings }) {
         <div className="footer-grid">
           <div className="footer-col">
             <div className="footer-logo">
-              <Image src="/images/bkf-logo.png" alt={s.nameTh} width={103} height={56} />
+              <Image src="/images/bkf-logo-white.svg" alt={s.nameTh} width={147} height={80} unoptimized />
             </div>
             <p>
               <strong>{s.nameTh}</strong>

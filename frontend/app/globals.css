@@ -225,8 +225,8 @@ table.ledger td.num { text-align: right; white-space: nowrap; font-variant-numer
 .footer-grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr 1fr; gap: 32px; }
 .footer-grid strong { color: #fff; }
 .footer-col { display: flex; flex-direction: column; gap: 10px; font-size: 14px; }
-.footer-logo { background: #fff; border-radius: 16px; padding: 10px 14px; align-self: flex-start; }
-.footer-logo img { height: 56px; width: auto; }
+.footer-logo { align-self: flex-start; margin-bottom: 4px; }
+.footer-logo img { display: block; height: 80px; width: auto; }
 .footer-bottom { border-top: 1px solid rgba(255, 255, 255, 0.2); margin-top: 36px; padding-top: 18px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font-size: 13px; opacity: 0.8; }
 @media (max-width: 860px) { .footer-grid { grid-template-columns: 1fr 1fr; } }
 @media (max-width: 520px) { .footer-grid { grid-template-columns: 1fr; } }
