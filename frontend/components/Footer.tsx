@@ -52,7 +52,7 @@ export default function Footer({ s }: { s: SiteSettings }) {
             <Link href="/support#socialgiver">Kata Group × Socialgiver</Link>
             <Link href="/contact?topic=partner">เป็นพาร์ทเนอร์</Link>
             <a className="sub-link" href="https://www.beyondresort.com/" target="_blank" rel="noopener noreferrer">
-              ดูโรงแรมของเรา
+              ดูโรงแรมของเรา <span className="ext" aria-hidden="true">↗</span>
             </a>
             {s.social.map((x) => (
               <a key={x.url} href={x.url} target="_blank" rel="noopener noreferrer">
