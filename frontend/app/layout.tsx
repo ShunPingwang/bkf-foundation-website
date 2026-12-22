@@ -19,7 +19,6 @@ export async function generateMetadata(): Promise<Metadata> {
     title: { default: `${s.nameTh} | ${s.nameEn}`, template: `%s | ${s.nameTh}` },
     description: s.heroSubtitle,
     openGraph: { siteName: s.nameTh, locale: "th_TH", type: "website", images: s.heroImage ? [s.heroImage.src] : [] },
-    icons: { icon: "/images/bkf-logo.png" },
   };
 }
 
