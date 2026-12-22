@@ -21,12 +21,8 @@ export default function Header({ name }: { name: string }) {
     <header className="site-header">
       <div className="wrap bar">
         <Link href="/" className="brand" aria-label={`${name} หน้าแรก`}>
-          <Image src="/images/bkf-logo-color.svg" alt="" width={99} height={54} priority unoptimized />
-          <span>
-            มูลนิธิ
-            <br />
-            บียอนด์กะตะกรุ๊ป
-          </span>
+          <Image src="/images/bkf-logo-color.svg" alt="" width={116} height={44} priority unoptimized />
+          <span>มูลนิธิบียอนด์กะตะกรุ๊ป</span>
         </Link>
         <button className="menu-btn" aria-expanded={open} aria-controls="main-nav" onClick={() => setOpen((o) => !o)}>
           {open ? "ปิดเมนู" : "เมนู"}

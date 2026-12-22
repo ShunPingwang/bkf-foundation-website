@@ -67,8 +67,9 @@ a:hover { color: var(--kata-plum); }
 .site-header { position: sticky; top: 0; z-index: 50; background: rgba(247, 243, 246, 0.86); backdrop-filter: blur(14px); }
 .site-header .bar { display: flex; align-items: center; justify-content: space-between; gap: 18px; padding: 14px 0; }
 .brand { display: flex; align-items: center; gap: 12px; color: var(--kata-plum); }
-.brand img { height: 54px; width: auto; }
-.brand span { font-weight: 600; font-size: 14px; line-height: 1.25; border-left: 1px solid var(--ink-300); padding-left: 12px; }
+.brand img { height: 44px; width: auto; }
+.brand span { font-weight: 600; font-size: 16px; line-height: 1.25; white-space: nowrap; border-left: 1px solid var(--ink-300); padding-left: 12px; }
+@media (max-width: 420px) { .brand { gap: 8px; } .brand img { height: 36px; } .brand span { font-size: 14px; padding-left: 8px; } }
 .brand:hover { color: var(--kata-plum); }
 .nav { display: flex; align-items: center; gap: 4px; }
 .nav a { color: var(--kata-plum); font-weight: 500; font-size: 15px; padding: 8px 12px; border-radius: 999px; }
@@ -226,7 +227,7 @@ table.ledger td.num { text-align: right; white-space: nowrap; font-variant-numer
 .footer-grid strong { color: #fff; }
 .footer-col { display: flex; flex-direction: column; gap: 10px; font-size: 14px; }
 .footer-logo { align-self: flex-start; margin-bottom: 4px; }
-.footer-logo img { display: block; height: 80px; width: auto; }
+.footer-logo img { display: block; height: 64px; width: auto; }
 .footer-bottom { border-top: 1px solid rgba(255, 255, 255, 0.2); margin-top: 36px; padding-top: 18px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font-size: 13px; opacity: 0.8; }
 @media (max-width: 860px) { .footer-grid { grid-template-columns: 1fr 1fr; } }
 @media (max-width: 520px) { .footer-grid { grid-template-columns: 1fr; } }
