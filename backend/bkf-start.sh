@@ -17,4 +17,7 @@ if [ -n "$BKF_ADMIN_PASSWORD" ] && ! $WP core is-installed 2>/dev/null; then
   $WP eval-file /usr/src/bkf-seed/seed.php || echo "bkf: นำเข้าข้อมูลไม่สำเร็จ"
   chown -R www-data:www-data /var/www/html/wp-content
 fi
+# บาง host (เช่น Railway) เปิด MPM มากกว่าหนึ่งตัว ทำให้ Apache ไม่ยอมเริ่ม ใช้ prefork ตัวเดียว
+rm -f /etc/apache2/mods-enabled/mpm_event.* /etc/apache2/mods-enabled/mpm_worker.*
+[ -e /etc/apache2/mods-enabled/mpm_prefork.load ] || a2enmod mpm_prefork >/dev/null
 exec apache2-foreground "$@"
