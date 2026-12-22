@@ -242,6 +242,10 @@ table.ledger td.num { text-align: right; white-space: nowrap; font-variant-numer
 .footer-col { display: flex; flex-direction: column; gap: 10px; font-size: 14px; }
 .footer-logo { align-self: flex-start; margin-bottom: 4px; }
 .footer-logo img { display: block; height: 64px; width: auto; }
+.footer-contact { display: flex; flex-wrap: wrap; gap: 8px 18px; }
+.footer-contact a { display: inline-flex; align-items: center; gap: 10px; }
+.footer-contact .ico { width: 34px; height: 34px; border-radius: 50%; background: rgba(255, 255, 255, 0.12); display: inline-flex; align-items: center; justify-content: center; flex: none; transition: background 0.2s var(--ease); }
+.footer-contact a:hover .ico { background: rgba(255, 255, 255, 0.24); }
 .footer-bottom { border-top: 1px solid rgba(255, 255, 255, 0.2); margin-top: 36px; padding-top: 18px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font-size: 13px; opacity: 0.8; }
 @media (max-width: 860px) { .footer-grid { grid-template-columns: 1fr 1fr; } }
 @media (max-width: 520px) { .footer-grid { grid-template-columns: 1fr; } }

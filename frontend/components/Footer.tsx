@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import type { SiteSettings } from "@/lib/types";
+import { MailIcon, PhoneIcon } from "./icons";
 
 export default function Footer({ s }: { s: SiteSettings }) {
   const year = new Date().getFullYear() + 543;
@@ -18,15 +19,18 @@ export default function Footer({ s }: { s: SiteSettings }) {
               {s.nameEn} ({s.shortName})
             </p>
             <p>{s.contact.address}</p>
-            <p>
-              โทร <a href={`tel:${s.contact.phone.replace(/\s/g, "")}`}>{s.contact.phone}</a>
+            <div className="footer-contact">
+              <a href={`tel:${s.contact.phone.replace(/\s/g, "")}`} aria-label={`โทร ${s.contact.phone}`}>
+                <span className="ico"><PhoneIcon /></span>
+                {s.contact.phone}
+              </a>
               {s.contact.email && (
-                <>
-                  {" · "}
-                  <a href={`mailto:${s.contact.email}`}>{s.contact.email}</a>
-                </>
+                <a href={`mailto:${s.contact.email}`} aria-label={`อีเมล ${s.contact.email}`}>
+                  <span className="ico"><MailIcon /></span>
+                  {s.contact.email}
+                </a>
               )}
-            </p>
+            </div>
           </div>
           <div className="footer-col">
             <strong>มูลนิธิ</strong>
