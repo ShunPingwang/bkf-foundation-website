@@ -21,7 +21,7 @@ export default function Header({ name }: { name: string }) {
     <header className="site-header">
       <div className="wrap bar">
         <Link href="/" className="brand" aria-label={`${name} หน้าแรก`}>
-          <Image src="/images/bkf-logo.png" alt="" width={85} height={46} priority />
+          <Image src="/images/bkf-logo-color.svg" alt="" width={99} height={54} priority unoptimized />
           <span>
             มูลนิธิ
             <br />

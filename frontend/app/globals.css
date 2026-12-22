@@ -67,7 +67,7 @@ a:hover { color: var(--kata-plum); }
 .site-header { position: sticky; top: 0; z-index: 50; background: rgba(247, 243, 246, 0.86); backdrop-filter: blur(14px); }
 .site-header .bar { display: flex; align-items: center; justify-content: space-between; gap: 18px; padding: 14px 0; }
 .brand { display: flex; align-items: center; gap: 12px; color: var(--kata-plum); }
-.brand img { height: 46px; width: auto; }
+.brand img { height: 54px; width: auto; }
 .brand span { font-weight: 600; font-size: 14px; line-height: 1.25; border-left: 1px solid var(--ink-300); padding-left: 12px; }
 .brand:hover { color: var(--kata-plum); }
 .nav { display: flex; align-items: center; gap: 4px; }
