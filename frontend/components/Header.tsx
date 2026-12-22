@@ -1,0 +1,47 @@
+"use client";
+import Image from "next/image";
+import Link from "next/link";
+import { usePathname } from "next/navigation";
+import { useEffect, useState } from "react";
+
+export const NAV = [
+  { href: "/about", label: "เกี่ยวกับมูลนิธิ" },
+  { href: "/projects", label: "โครงการ" },
+  { href: "/projects#impact", label: "ผลลัพธ์" },
+  { href: "/support", label: "ร่วมสนับสนุน" },
+  { href: "/news", label: "ข่าวสาร" },
+  { href: "/contact", label: "ติดต่อเรา" },
+];
+
+export default function Header({ name }: { name: string }) {
+  const path = usePathname();
+  const [open, setOpen] = useState(false);
+  useEffect(() => setOpen(false), [path]);
+  return (
+    <header className="site-header">
+      <div className="wrap bar">
+        <Link href="/" className="brand" aria-label={`${name} หน้าแรก`}>
+          <Image src="/images/bkf-logo.png" alt="" width={85} height={46} priority />
+          <span>
+            มูลนิธิ
+            <br />
+            บียอนด์กะตะกรุ๊ป
+          </span>
+        </Link>
+        <button className="menu-btn" aria-expanded={open} aria-controls="main-nav" onClick={() => setOpen((o) => !o)}>
+          {open ? "ปิดเมนู" : "เมนู"}
+        </button>
+        <nav id="main-nav" className="nav" data-open={open} aria-label="เมนูหลัก">
+          {NAV.map((n) => (
+            <Link key={n.href} href={n.href} aria-current={!n.href.includes("#") && path.startsWith(n.href) ? "page" : undefined}>
+              {n.label}
+            </Link>
+          ))}
+        </nav>
+        <Link className="pill pill-primary header-cta" href="/support" style={{ minHeight: 44 }}>
+          ร่วมทำดีกับเรา
+        </Link>
+      </div>
+    </header>
+  );
+}
