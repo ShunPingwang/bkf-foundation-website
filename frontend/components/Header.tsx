@@ -24,8 +24,18 @@ export default function Header({ name }: { name: string }) {
           <Image src="/images/bkf-logo-color.svg" alt="" width={116} height={44} priority unoptimized />
           <span>มูลนิธิบียอนด์กะตะกรุ๊ป</span>
         </Link>
-        <button className="menu-btn" aria-expanded={open} aria-controls="main-nav" onClick={() => setOpen((o) => !o)}>
-          {open ? "ปิดเมนู" : "เมนู"}
+        <button
+          className="menu-btn"
+          aria-expanded={open}
+          aria-controls="main-nav"
+          aria-label={open ? "ปิดเมนู" : "เปิดเมนู"}
+          onClick={() => setOpen((o) => !o)}
+        >
+          <span className="burger" data-open={open} aria-hidden="true">
+            <i />
+            <i />
+            <i />
+          </span>
         </button>
         <nav id="main-nav" className="nav" data-open={open} aria-label="เมนูหลัก">
           {NAV.map((n) => (
