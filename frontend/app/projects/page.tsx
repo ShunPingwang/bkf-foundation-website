@@ -35,26 +35,32 @@ export default async function Projects({ searchParams }: { searchParams: SP }) {
         crumbs={[{ href: "/projects", label: "โครงการ" }]}
       />
 
-      <div className="section-head" style={{ marginTop: 36 }}>
-        <div className="tabs" aria-label="สถานะโครงการ">
-          <Link href={href({ category })} aria-current={!status}>
-            ทั้งหมด
-          </Link>
-          {STATUS_KEYS.map((s) => (
-            <Link key={s} href={href({ status: s, category })} aria-current={status === s}>
-              {s === "past" ? "ที่ผ่านมา + ผลลัพธ์" : STATUS[s].label}
+      <div className="filter-panel">
+        <div className="filter-row">
+          <span className="filter-label">สถานะ</span>
+          <div className="chips" aria-label="สถานะโครงการ">
+            <Link className="chip" href={href({ category })} aria-current={!status}>
+              ทั้งหมด
             </Link>
-          ))}
+            {STATUS_KEYS.map((s) => (
+              <Link key={s} className="chip" href={href({ status: s, category })} aria-current={status === s}>
+                {s === "past" ? "ที่ผ่านมา + ผลลัพธ์" : STATUS[s].label}
+              </Link>
+            ))}
+          </div>
         </div>
-        <div className="chips" aria-label="หมวดโครงการ">
-          <Link className="chip" href={href({ status })} aria-current={!category}>
-            ทุกหมวด
-          </Link>
-          {CATEGORY_KEYS.map((c) => (
-            <Link key={c} className="chip" href={href({ status, category: c })} aria-current={category === c}>
-              {CATEGORY[c].label}
+        <div className="filter-row">
+          <span className="filter-label">หมวด</span>
+          <div className="chips" aria-label="หมวดโครงการ">
+            <Link className="chip" href={href({ status })} aria-current={!category}>
+              ทุกหมวด
             </Link>
-          ))}
+            {CATEGORY_KEYS.map((c) => (
+              <Link key={c} className="chip" href={href({ status, category: c })} aria-current={category === c}>
+                {CATEGORY[c].label}
+              </Link>
+            ))}
+          </div>
         </div>
       </div>
 
