@@ -79,7 +79,11 @@ export default async function Home() {
         )}
 
         <Link className="t c4 pad flex-col between on-dark bg-blue" href="/support#socialgiver">
-          <span style={{ fontSize: 14, fontWeight: 600, color: "var(--accent-aqua)" }}>Kata Group × Socialgiver</span>
+          <span className="sg-eyebrow">
+            Kata Group ×{" "}
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src="/images/socialgiver-logo-white.png" alt="Socialgiver" width={1002} height={140} />
+          </span>
           <div className="flex-col" style={{ gap: 4 }}>
             <h3 className="h-tile">ร่วมสนับสนุนกิจกรรมเพื่อสังคม</h3>
             <span style={{ fontSize: 14, color: "#dbe9f7" }}>เลือกกิจกรรมที่เราคัดมา →</span>
@@ -182,7 +186,11 @@ export default async function Home() {
       <div className="bento section" id="socialgiver">
         <section className="t c4 r2 pad on-dark bg-blue flex-col between" style={{ padding: 36, gap: 24 }}>
           <div className="flex-col" style={{ gap: 14 }}>
-            <span style={{ fontSize: 14, fontWeight: 600, color: "var(--accent-aqua)" }}>Kata Group × Socialgiver</span>
+            <span className="sg-eyebrow">
+            Kata Group ×{" "}
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src="/images/socialgiver-logo-white.png" alt="Socialgiver" width={1002} height={140} />
+          </span>
             <h2 style={{ fontSize: 34 }}>ร่วมทำดีได้ทุกวัน ผ่านกิจกรรมที่เราคัดมา</h2>
             <p style={{ fontSize: 16, color: "#dbe9f7" }}>เลือกกิจกรรมที่สนใจ คลิกเพื่อไปสนับสนุนได้โดยตรงบน Socialgiver</p>
           </div>

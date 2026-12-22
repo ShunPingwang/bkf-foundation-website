@@ -73,7 +73,11 @@ export default async function Support() {
 
       {/* 2: Socialgiver */}
       <div className="section-head" id="socialgiver" style={{ scrollMarginTop: 90 }}>
-        <h2 className="h-section">Kata Group × Socialgiver</h2>
+        <h2 className="h-section sg-title">
+          Kata Group ×{" "}
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src="/images/socialgiver-logo.png" alt="Socialgiver" width={1002} height={140} />
+        </h2>
         <a href="https://www.socialgiver.com/en/give" target="_blank" rel="noopener noreferrer" className="link-arrow" style={{ color: "var(--blue-sky)" }}>
           ดูกิจกรรมทั้งหมดที่ Socialgiver ↗
         </a>
