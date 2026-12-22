@@ -111,6 +111,12 @@ a:hover { color: var(--kata-plum); }
   transition: transform 0.22s var(--ease), box-shadow 0.22s var(--ease);
 }
 a.t:hover { transform: translateY(-3px); box-shadow: var(--shadow-raised); color: inherit; }
+a.t.on-dark, a.t.on-dark:hover { color: #fff; }
+a.t .photo img, a.t .photo .pattern { transition: transform 0.5s var(--ease); }
+a.t:hover .photo img, a.t:hover .photo .pattern { transform: scale(1.04); }
+a.t .h-tile, a.t h3 { transition: color 0.2s var(--ease); }
+a.t:not(.on-dark):hover .h-tile, a.t:not(.on-dark):hover h3 { color: var(--kata-purple); }
+a.t:focus-visible { outline: 3px solid var(--kata-purple); outline-offset: 3px; }
 .pad { padding: 28px; }
 .pad-lg { padding: 40px; }
 .flex-col { display: flex; flex-direction: column; gap: 12px; }
