@@ -1,3 +1,17 @@
+# Deploy: ทั้งหมดบน Railway (ใช้อยู่ตอนนี้)
+
+Project Railway หนึ่งตัว มี 3 service แยกกัน
+```
+web        ──▶ Next.js (Root Directory = frontend)
+wordpress  ──▶ WordPress (Root Directory = backend, Volume ที่ /var/www/html)
+MySQL      ──▶ ฐานข้อมูลของ WordPress
+```
+- ถ้าตั้งตัวแปร `BKF_ADMIN_PASSWORD` ไว้ที่ service wordpress ตัว container จะติดตั้ง WordPress และนำเข้าข้อมูลมูลนิธิให้เองตอนเปิดครั้งแรก (ดู `backend/bkf-start.sh`) ผู้ใช้ admin คือ `BKF_ADMIN_USER` (ค่าเริ่มต้น `bkfadmin`)
+- service web ตั้ง `WORDPRESS_URL`, `SITE_URL`, `REVALIDATE_SECRET`, `CONTACT_SECRET` (สองตัวหลังต้องตรงกับ `BKF_REVALIDATE_SECRET` และ `BKF_CONTACT_SECRET` ฝั่ง wordpress)
+- ตอนแรกใช้โดเมนชั่วคราว `*.up.railway.app` เมื่อมีโดเมนจริงให้เพิ่ม Custom Domain แล้วแก้ `SITE_URL`, `WORDPRESS_URL`, `BKF_FRONTEND_URL` และ WordPress Settings → General ให้ตรงกัน
+
+---
+
 # Deploy: Frontend และ Backend แยก host
 
 ```
