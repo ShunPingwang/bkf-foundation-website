@@ -93,6 +93,14 @@ a:hover { color: var(--kata-plum); }
   .header-cta { display: none !important; }
 }
 
+.header-cta { display: flex; flex-direction: column; align-items: center; gap: 4px; }
+.sub-link { font-size: 13px; text-decoration: underline; text-underline-offset: 3px; color: var(--kata-plum); }
+.sub-link:hover { color: var(--kata-purple); }
+.site-footer .sub-link { font-size: 13px; color: rgba(255, 255, 255, 0.85); }
+.site-footer .sub-link:hover { color: #fff; }
+.nav-hotels { display: none; }
+@media (max-width: 1020px) { .nav a.nav-hotels { display: block; font-size: 14px; text-decoration: underline; text-underline-offset: 3px; } }
+
 /* ---------- Buttons / pills / badges ---------- */
 .pill {
   display: inline-flex; align-items: center; justify-content: center; gap: 8px;

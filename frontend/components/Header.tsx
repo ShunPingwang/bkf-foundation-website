@@ -43,10 +43,18 @@ export default function Header({ name }: { name: string }) {
               {n.label}
             </Link>
           ))}
+          <a className="nav-hotels" href="https://www.beyondresort.com/" target="_blank" rel="noopener noreferrer">
+            ดูโรงแรมของเรา
+          </a>
         </nav>
-        <Link className="pill pill-primary header-cta" href="/support" style={{ minHeight: 44 }}>
-          ร่วมทำดีกับเรา
-        </Link>
+        <div className="header-cta">
+          <Link className="pill pill-primary" href="/support" style={{ minHeight: 44 }}>
+            ร่วมทำดีกับเรา
+          </Link>
+          <a className="sub-link" href="https://www.beyondresort.com/" target="_blank" rel="noopener noreferrer">
+            ดูโรงแรมของเรา
+          </a>
+        </div>
       </div>
     </header>
   );
