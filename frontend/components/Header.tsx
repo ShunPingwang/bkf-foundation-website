@@ -44,7 +44,7 @@ export default function Header({ name }: { name: string }) {
             </Link>
           ))}
           <a className="nav-hotels" href="https://www.beyondresort.com/" target="_blank" rel="noopener noreferrer">
-            ดูโรงแรมของเรา <span className="ext" aria-hidden="true">↗</span>
+            ดูโรงแรมของเรา<span className="ext" aria-hidden="true">↗</span>
           </a>
         </nav>
         <div className="header-cta">

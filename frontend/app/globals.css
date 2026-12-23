@@ -100,6 +100,8 @@ a:hover { color: var(--kata-plum); }
 .site-footer .sub-link:hover { color: #fff; }
 .nav-hotels { display: none; }
 .ext { display: inline-block; text-decoration: none; margin-left: 2px; }
+.header-cta .sub-link { position: relative; }
+.header-cta .ext { position: absolute; left: 100%; top: 0; margin-left: 4px; }
 @media (max-width: 1020px) { .nav a.nav-hotels { display: block; font-size: 14px; text-decoration: underline; text-underline-offset: 3px; } }
 
 /* ---------- Buttons / pills / badges ---------- */
