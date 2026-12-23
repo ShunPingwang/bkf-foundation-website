@@ -197,6 +197,16 @@ a.t:focus-visible { outline: 3px solid var(--kata-purple); outline-offset: 3px; 
   color: var(--ink-700); font: 600 14px var(--font-core); display: inline-flex; align-items: center; cursor: pointer;
 }
 .tabs [aria-selected="true"], .tabs [aria-current="true"] { background: var(--kata-purple); color: #fff; }
+.status-tabs .tab-count { opacity: 0.7; margin-left: 6px; }
+@media (max-width: 640px) {
+  .section-head:has(.status-tabs) { flex-direction: column; align-items: stretch; }
+  .status-tabs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4px; border-radius: 20px; padding: 5px; width: 100%; }
+  .status-tabs button { flex-direction: column-reverse; justify-content: center; gap: 2px; min-height: 64px; padding: 6px 4px; border-radius: 15px; text-align: center; line-height: 1.25; }
+  .status-tabs .tab-count { margin: 0; opacity: 1; font-size: 20px; font-weight: 700; color: var(--kata-purple); }
+  .status-tabs [aria-selected="true"] .tab-count { color: #fff; }
+  .status-tabs .tab-label { font-size: 12.5px; font-weight: 600; }
+  .status-tabs .tab-extra { display: none; }
+}
 .chips { display: flex; flex-wrap: wrap; gap: 8px; }
 .chip { min-height: 40px; padding: 0 16px; border-radius: 999px; background: #fff; border: 1px solid var(--ink-200); color: var(--ink-700); font-size: 14px; font-weight: 500; display: inline-flex; align-items: center; }
 .chip[aria-current="true"] { background: var(--kata-plum); color: #fff; border-color: var(--kata-plum); }

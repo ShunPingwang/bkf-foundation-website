@@ -15,11 +15,19 @@ export default function HomeProjects({ projects }: { projects: Project[] }) {
     <>
       <div className="section-head">
         <h2 className="h-section">โครงการของเรา</h2>
-        <div className="tabs" role="tablist" aria-label="สถานะโครงการ">
+        <div className="tabs status-tabs" role="tablist" aria-label="สถานะโครงการ">
           {STATUS_KEYS.map((s) => (
             <button key={s} role="tab" aria-selected={tab === s} onClick={() => setTab(s)}>
-              {s === "past" ? "ที่ผ่านมา + ผลลัพธ์" : STATUS[s].label}
-              <span style={{ opacity: 0.7, marginLeft: 6 }}>{projects.filter((p) => p.status === s).length}</span>
+              <span className="tab-label">
+                {s === "past" ? (
+                  <>
+                    ที่ผ่านมา<span className="tab-extra"> + ผลลัพธ์</span>
+                  </>
+                ) : (
+                  STATUS[s].label
+                )}
+              </span>
+              <span className="tab-count">{projects.filter((p) => p.status === s).length}</span>
             </button>
           ))}
         </div>
